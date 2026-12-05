@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NTW SPCK - Trang cá nhân</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <div class="wrapper">
+
+    <div class="main">
+
+      <div class="card" id="profile-header"></div>
+
+      <div class="card">
+        <h2 class="section-title">Thống kê</h2>
+        <div class="stat-row">
+          <div class="stat-box">
+            <span class="stat-number" id="pstat-posts">0</span>
+            <span class="stat-label">Bài viết</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" id="pstat-resources">0</span>
+            <span class="stat-label">Tài liệu</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" id="pstat-friends">0</span>
+            <span class="stat-label">Bạn bè</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number" id="pstat-likes">0</span>
+            <span class="stat-label">Lượt thích</span>
+          </div>
+          <div class="clear"></div>
+        </div>
+      </div>
+
+      <div class="card" id="profile-friend-action"></div>
+
+      <div class="card" id="profile-edit-card" style="display: none;">
+        <h2 class="section-title">Chỉnh sửa thông tin cá nhân</h2>
+        <form onsubmit="return saveProfile()">
+          <div class="form-row">
+            <label for="pe-name">Tên hiển thị</label>
+            <input type="text" id="pe-name">
+          </div>
+          <div class="form-row">
+            <label for="pe-bio">Giới thiệu bản thân</label>
+            <textarea id="pe-bio" rows="3" cols="60"></textarea>
+          </div>
+          <p id="profile-message" class="error"></p>
+          <div class="actions">
+            <input type="submit" class="btn" value="Lưu thông tin">
+          </div>
+        </form>
+      </div>
+
+      <div id="profile-own-sections" style="display: none;">
+
+        <div class="card">
+          <h2 class="section-title">Lời mời kết bạn đến</h2>
+          <div id="incoming-list"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="section-title">Lời mời đã gửi</h2>
+          <div id="outgoing-list"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="section-title">Bạn bè</h2>
+          <div id="friend-list"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="section-title">Tài liệu đã lưu</h2>
+          <div id="saved-list"></div>
+        </div>
+
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Bài viết</h2>
+        <div id="profile-posts"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Tài liệu đã chia sẻ</h2>
+        <div id="profile-resources"></div>
+      </div>
+
+    </div>
+
+    <div class="side">
+      <div class="card">
+        <h2 class="section-title">Gợi ý</h2>
+        <ul class="side-list">
+          <li><a href="index.html">Xem bảng tin</a></li>
+          <li><a href="resources.html">Tìm tài liệu mới</a></li>
+          <li><a href="post-form.html" onclick="startNewPost(); return false;">Đăng bài thảo luận</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Ghi chú</h2>
+        <p class="muted">Trang cá nhân chỉ hiển thị nội dung mà người xem có quyền xem. Nội dung Bạn bè hoặc Chỉ mình tôi sẽ bị ẩn với người khác.</p>
+      </div>
+    </div>
+
+    <div class="clear"></div>
+
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/profile.js"></script>
+  <script type="text/javascript">
+    initProfilePage();
+  </script>
+
+</body>
+</html>

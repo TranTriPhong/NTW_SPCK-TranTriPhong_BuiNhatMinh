@@ -1,0 +1,521 @@
+/* ============================================================
+   style.css - Giao diện đơn giản
+   Chỉ dùng: selector thẻ/class/id, box model, float, clear,
+   background, border, text, pseudo-class :hover / :focus.
+   Không dùng flex, grid, media query, transition, animation.
+   ============================================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #223333;
+  background-color: #eef3f3;
+}
+
+a {
+  color: #1f5f5b;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #b45309;
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  border: 0;
+}
+
+/* ---------------------- KHUNG TRANG ---------------------- */
+
+.wrapper {
+  width: 94%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.clear {
+  clear: both;
+}
+
+.main {
+  width: 66%;
+  float: left;
+}
+
+.side {
+  width: 31%;
+  float: right;
+}
+
+.page-title {
+  font-size: 24px;
+  margin-bottom: 14px;
+  color: #174743;
+}
+
+.section-title {
+  font-size: 19px;
+  margin-bottom: 10px;
+  color: #174743;
+}
+
+/* ---------------------- HEADER / FOOTER ---------------------- */
+
+#site-header {
+  background-color: #1f5f5b;
+  border-bottom: 3px solid #174743;
+  padding: 10px 0;
+}
+
+.header-inner {
+  width: 94%;
+}
+
+.brand {
+  float: left;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+.brand:hover {
+  color: #ffe8b0;
+  text-decoration: none;
+}
+
+.menu {
+  float: right;
+}
+
+.menu-link {
+  float: left;
+  color: #ffffff;
+  padding: 12px 10px;
+  font-size: 14px;
+}
+
+.menu-link:hover {
+  color: #ffe8b0;
+  background-color: #174743;
+  text-decoration: none;
+}
+
+.menu-hello {
+  float: left;
+  color: #d7ecea;
+  padding: 12px 10px;
+  font-size: 14px;
+}
+
+#site-footer {
+  background-color: #174743;
+  color: #d7ecea;
+  margin-top: 26px;
+  padding: 18px 0;
+}
+
+.footer {
+  text-align: center;
+  font-size: 13px;
+}
+
+.footer p {
+  margin-bottom: 4px;
+}
+
+/* ---------------------- KHỐI NỘI DUNG ---------------------- */
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #c8d6d4;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.card-highlight {
+  border-left: 5px solid #1f5f5b;
+}
+
+.notice {
+  background-color: #fff7e0;
+  border: 1px solid #e8c46a;
+  color: #6b4a00;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.error {
+  color: #a83232;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.muted {
+  color: #5f6b6b;
+  font-size: 13px;
+}
+
+.empty {
+  color: #5f6b6b;
+  font-style: italic;
+  padding: 10px 0;
+}
+
+.post-title {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.post-content {
+  margin: 8px 0;
+}
+
+.meta {
+  color: #5f6b6b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.badge {
+  display: inline;
+  background-color: #e6f2f0;
+  border: 1px solid #b7d6d1;
+  color: #174743;
+  font-size: 12px;
+  padding: 2px 6px;
+  margin-right: 4px;
+}
+
+.badge-warn {
+  background-color: #fff3d6;
+  border-color: #e8c46a;
+  color: #6b4a00;
+}
+
+.tag {
+  display: inline;
+  background-color: #f1f5f5;
+  border: 1px solid #d4dedd;
+  color: #445555;
+  font-size: 12px;
+  padding: 2px 6px;
+  margin-right: 4px;
+}
+
+.tags {
+  margin: 6px 0;
+}
+
+.media {
+  margin: 10px 0;
+}
+
+.media img {
+  border: 1px solid #c8d6d4;
+}
+
+.media iframe {
+  width: 100%;
+  border: 1px solid #c8d6d4;
+}
+
+/* ---------------------- NÚT ---------------------- */
+
+.btn {
+  display: inline;
+  background-color: #1f5f5b;
+  color: #ffffff;
+  border: 1px solid #174743;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-right: 4px;
+}
+
+.btn:hover {
+  background-color: #174743;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn-light {
+  background-color: #ffffff;
+  color: #1f5f5b;
+  border: 1px solid #1f5f5b;
+}
+
+.btn-light:hover {
+  background-color: #e6f2f0;
+  color: #174743;
+}
+
+.btn-danger {
+  background-color: #a83232;
+  border-color: #8a2424;
+}
+
+.btn-danger:hover {
+  background-color: #8a2424;
+}
+
+.btn-small {
+  padding: 3px 8px;
+  font-size: 12px;
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+.actions a,
+.actions button {
+  margin-right: 5px;
+}
+
+/* ---------------------- BIỂU MẪU ---------------------- */
+
+.form-row {
+  margin-bottom: 10px;
+}
+
+.form-row label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.form-row input {
+  width: 94%;
+  padding: 7px;
+  border: 1px solid #a9bcba;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.form-row select {
+  width: 96%;
+  padding: 7px;
+  border: 1px solid #a9bcba;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.form-row textarea {
+  width: 96%;
+  padding: 7px;
+  border: 1px solid #a9bcba;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  border: 1px solid #1f5f5b;
+  background-color: #fbfffe;
+}
+
+.form-hint {
+  color: #5f6b6b;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+fieldset {
+  border: 1px solid #c8d6d4;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 5px;
+  color: #174743;
+}
+
+/* ---------------------- BẢNG ---------------------- */
+
+.table {
+  width: 100%;
+  border: 1px solid #c8d6d4;
+  background-color: #ffffff;
+}
+
+.table th {
+  background-color: #e6f2f0;
+  border: 1px solid #c8d6d4;
+  padding: 7px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.table td {
+  border: 1px solid #dbe5e4;
+  padding: 7px;
+  font-size: 14px;
+}
+
+/* ---------------------- BÌNH LUẬN ---------------------- */
+
+.comment {
+  border-top: 1px solid #dbe5e4;
+  padding: 10px 0;
+}
+
+.comment-head {
+  font-size: 13px;
+  color: #5f6b6b;
+  margin-bottom: 4px;
+}
+
+.comment-content {
+  margin-bottom: 6px;
+}
+
+.reply {
+  margin-left: 28px;
+  background-color: #f7fbfa;
+  padding-left: 10px;
+}
+
+.reply-indicator {
+  background-color: #e6f2f0;
+  border: 1px solid #b7d6d1;
+  padding: 8px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+/* ---------------------- TRANG CÁ NHÂN ---------------------- */
+
+.avatar {
+  float: left;
+  width: 68px;
+  height: 68px;
+  background-color: #1f5f5b;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding-top: 18px;
+  margin-right: 14px;
+  border: 2px solid #174743;
+}
+
+.profile-name {
+  font-size: 24px;
+  color: #174743;
+  margin-bottom: 4px;
+}
+
+.stat-row {
+  margin-top: 10px;
+}
+
+.stat-box {
+  float: left;
+  width: 22%;
+  margin-right: 2%;
+  background-color: #f1f8f7;
+  border: 1px solid #c8d6d4;
+  padding: 8px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f5f5b;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: #5f6b6b;
+}
+
+.user-line {
+  border-top: 1px solid #e2eae9;
+  padding: 8px 0;
+}
+
+.user-line a {
+  font-weight: bold;
+}
+
+/* ---------------------- KHOA TÌM KIẾM ---------------------- */
+
+.search-row {
+  margin-bottom: 12px;
+}
+
+.search-row input {
+  width: 52%;
+  padding: 7px;
+  border: 1px solid #a9bcba;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.search-row select {
+  padding: 7px;
+  border: 1px solid #a9bcba;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.side-list li {
+  border-top: 1px solid #e2eae9;
+  padding: 7px 0;
+  font-size: 14px;
+}
+
+.side-list li a {
+  font-weight: bold;
+}
+
+/* ---------------------- TRANG CHỦ ---------------------- */
+
+.hero {
+  background-color: #e6f2f0;
+  border: 1px solid #b7d6d1;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 26px;
+  color: #174743;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  margin-bottom: 10px;
+}
+
+.login-hint {
+  background-color: #fff7e0;
+  border: 1px solid #e8c46a;
+  padding: 10px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.auth-box {
+  width: 60%;
+  margin: 20px auto;
+}

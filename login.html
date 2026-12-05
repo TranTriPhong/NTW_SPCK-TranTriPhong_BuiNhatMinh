@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NTW SPCK - Đăng nhập</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <div class="wrapper">
+    <div class="card auth-box">
+      <h1 class="page-title">Đăng nhập</h1>
+
+      <form onsubmit="return doLogin()">
+        <div class="form-row">
+          <label for="login-username">Tên đăng nhập</label>
+          <input type="text" id="login-username" name="username">
+        </div>
+
+        <div class="form-row">
+          <label for="login-password">Mật khẩu</label>
+          <input type="password" id="login-password" name="password">
+        </div>
+
+        <p id="login-message" class="error"></p>
+
+        <div class="actions">
+          <input type="submit" class="btn" value="Đăng nhập">
+          <a class="btn btn-light" href="register.html">Chưa có tài khoản? Đăng ký</a>
+        </div>
+      </form>
+
+      <div class="notice">
+        Tài khoản demo: <b>mod</b>, <b>an</b>, <b>binh</b>, <b>chi</b> - mật khẩu <b>123456</b>.
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+
+</body>
+</html>

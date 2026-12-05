@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NTW SPCK - Kiểm duyệt</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <div class="wrapper">
+
+    <div class="main">
+
+      <h1 class="page-title">Trang kiểm duyệt</h1>
+
+      <div class="card">
+        <h2 class="section-title">Thống kê hệ thống</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Chỉ số</th>
+              <th>Giá trị</th>
+            </tr>
+          </thead>
+          <tbody id="mod-stats-body"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Bài viết chờ duyệt</h2>
+        <div id="pending-posts"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Tài liệu chờ duyệt</h2>
+        <div id="pending-resources"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Báo cáo đang mở</h2>
+        <div id="open-reports"></div>
+      </div>
+
+    </div>
+
+    <div class="side">
+      <div class="card">
+        <h2 class="section-title">Quy trình kiểm duyệt</h2>
+        <ul class="side-list">
+          <li>Đọc kỹ nội dung trước khi duyệt.</li>
+          <li>Yêu cầu sửa khi nội dung chưa đạt.</li>
+          <li>Từ chối nội dung sai quy định.</li>
+          <li>Xử lý báo cáo công khai, minh bạch.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Liên kết</h2>
+        <ul class="side-list">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="resources.html">Kho tài liệu</a></li>
+          <li><a href="profile.html">Trang cá nhân</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clear"></div>
+
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/mod.js"></script>
+  <script type="text/javascript">
+    initModPage();
+  </script>
+
+</body>
+</html>

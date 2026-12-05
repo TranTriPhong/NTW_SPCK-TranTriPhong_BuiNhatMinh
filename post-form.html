@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NTW SPCK - Đăng bài</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <div class="wrapper">
+
+    <div class="main">
+      <div class="card">
+        <h1 class="page-title" id="post-form-title">Đăng bài mới</h1>
+        <p class="muted" id="post-form-note">Bài viết mới sẽ ở trạng thái chờ kiểm duyệt.</p>
+
+        <form onsubmit="return savePost()">
+          <div class="form-row">
+            <label for="pf-title">Tiêu đề</label>
+            <input type="text" id="pf-title">
+          </div>
+
+          <div class="form-row">
+            <label for="pf-content">Nội dung</label>
+            <textarea id="pf-content" rows="8" cols="60"></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="pf-tags">Thẻ chủ đề</label>
+            <input type="text" id="pf-tags">
+            <p class="form-hint">Ví dụ: javascript, ôn thi, đồ án</p>
+          </div>
+
+          <div class="form-row">
+            <label for="pf-media-type">Loại đính kèm</label>
+            <select id="pf-media-type">
+              <option value="none">Không có</option>
+              <option value="image">Ảnh</option>
+              <option value="video">Video (đường dẫn nhúng)</option>
+              <option value="link">Liên kết</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="pf-media-url">Đường dẫn đính kèm</label>
+            <input type="text" id="pf-media-url">
+          </div>
+
+          <fieldset>
+            <legend>Phạm vi hiển thị</legend>
+            <div class="form-row">
+              <label for="pf-visibility">Ai được xem bài viết?</label>
+              <select id="pf-visibility">
+                <option value="public">Công khai</option>
+                <option value="friends">Bạn bè</option>
+                <option value="me">Chỉ mình tôi</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <p id="pf-message" class="error"></p>
+
+          <div class="actions">
+            <input type="submit" class="btn" value="Lưu bài viết">
+            <a class="btn btn-light" href="index.html">Huỷ</a>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="side">
+      <div class="card">
+        <h2 class="section-title">Lưu ý</h2>
+        <ul class="side-list">
+          <li>Tiêu đề và nội dung không được để trống.</li>
+          <li>Bài đã duyệt khi sửa sẽ quay về chờ duyệt.</li>
+          <li>Phạm vi Bạn bè chỉ hiện với bạn bè đã kết bạn.</li>
+          <li>Video cần đường dẫn nhúng trực tiếp (embed).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clear"></div>
+
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/post-form.js"></script>
+  <script type="text/javascript">
+    initPostForm();
+  </script>
+
+</body>
+</html>

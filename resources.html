@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NTW SPCK - Kho tài liệu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <div class="wrapper">
+
+    <div class="main">
+
+      <h1 class="page-title">Kho tài liệu học tập</h1>
+
+      <div id="resource-login-hint" class="login-hint" style="display: none;">
+        Bạn cần <a href="login.html">đăng nhập</a> để chia sẻ hoặc lưu tài liệu.
+      </div>
+
+      <div class="card" id="resource-form-card">
+        <h2 class="section-title" id="resource-form-title">Chia sẻ tài liệu mới</h2>
+        <div class="notice" id="resource-edit-note" style="display: none;">
+          Tài liệu đang được sửa. Khi lưu, tài liệu sẽ quay về trạng thái chờ duyệt.
+        </div>
+
+        <form onsubmit="return saveResource()">
+          <div class="form-row">
+            <label for="rf-title">Tiêu đề tài liệu</label>
+            <input type="text" id="rf-title">
+          </div>
+
+          <div class="form-row">
+            <label for="rf-description">Mô tả</label>
+            <textarea id="rf-description" rows="3" cols="60"></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="rf-type">Loại tài liệu</label>
+            <select id="rf-type">
+              <option value="Tài liệu">Tài liệu</option>
+              <option value="Slide">Slide</option>
+              <option value="Video">Video</option>
+              <option value="Đề thi">Đề thi</option>
+              <option value="Khác">Khác</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="rf-subject">Môn học</label>
+            <select id="rf-subject">
+              <option value="Lập trình">Lập trình</option>
+              <option value="Cấu trúc dữ liệu">Cấu trúc dữ liệu</option>
+              <option value="Cơ sở dữ liệu">Cơ sở dữ liệu</option>
+              <option value="Thiết kế">Thiết kế</option>
+              <option value="Khác">Khác</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="rf-url">Đường dẫn tài liệu</label>
+            <input type="text" id="rf-url">
+            <p class="form-hint">Bắt đầu bằng http:// hoặc https://</p>
+          </div>
+
+          <div class="form-row">
+            <label for="rf-visibility">Phạm vi chia sẻ</label>
+            <select id="rf-visibility">
+              <option value="public">Công khai</option>
+              <option value="friends">Bạn bè</option>
+              <option value="me">Chỉ mình tôi</option>
+            </select>
+          </div>
+
+          <p id="rf-message" class="error"></p>
+
+          <div class="actions">
+            <button type="submit" class="btn" id="rf-submit">Đăng tài liệu</button>
+            <a class="btn btn-light" href="resources.html" onclick="startNewResource(); return false;">Làm mới biểu mẫu</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Danh sách tài liệu</h2>
+
+        <form class="search-row" onsubmit="return runResourceFilter()">
+          <input type="text" id="resource-search">
+          <select id="resource-subject">
+            <option value="">Tất cả môn</option>
+            <option value="Lập trình">Lập trình</option>
+            <option value="Cấu trúc dữ liệu">Cấu trúc dữ liệu</option>
+            <option value="Cơ sở dữ liệu">Cơ sở dữ liệu</option>
+            <option value="Thiết kế">Thiết kế</option>
+            <option value="Khác">Khác</option>
+          </select>
+          <select id="resource-type">
+            <option value="">Tất cả loại</option>
+            <option value="Tài liệu">Tài liệu</option>
+            <option value="Slide">Slide</option>
+            <option value="Video">Video</option>
+            <option value="Đề thi">Đề thi</option>
+            <option value="Khác">Khác</option>
+          </select>
+          <select id="resource-sort">
+            <option value="newest">Mới nhất</option>
+            <option value="title">Tiêu đề A-Z</option>
+          </select>
+          <input type="submit" class="btn" value="Lọc">
+        </form>
+
+        <p id="resource-count" class="muted"></p>
+        <div id="resource-list"></div>
+      </div>
+
+    </div>
+
+    <div class="side">
+      <div class="card">
+        <h2 class="section-title">Mẹo sử dụng</h2>
+        <ul class="side-list">
+          <li>Tìm theo tên, mô tả hoặc môn học.</li>
+          <li>Lọc theo môn và loại tài liệu.</li>
+          <li>Lưu tài liệu để xem lại ở trang cá nhân.</li>
+          <li>Tài liệu mới cần kiểm duyệt trước khi công khai.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Liên kết</h2>
+        <ul class="side-list">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="profile.html">Trang cá nhân</a></li>
+          <li><a href="mod.html">Kiểm duyệt</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="clear"></div>
+
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/resources.js"></script>
+  <script type="text/javascript">
+    initResourcesPage();
+  </script>
+
+</body>
+</html>

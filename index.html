@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NTW SPCK - Trang chủ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <div class="wrapper">
+
+    <div class="main">
+
+      <div class="hero">
+        <h1>Diễn đàn học tập NTW SPCK</h1>
+        <p>Nơi sinh viên đặt câu hỏi, chia sẻ tài liệu và kết nối với nhau. Bài viết công khai ai cũng xem được; bài của bạn bè hoặc riêng tư cần đăng nhập.</p>
+        <a class="btn" href="post-form.html" onclick="startNewPost(); return false;">Đăng bài mới</a>
+        <a class="btn btn-light" href="resources.html">Xem kho tài liệu</a>
+      </div>
+
+      <div id="home-login-hint" class="login-hint">
+        Bạn đang xem với tư cách khách. <a href="login.html">Đăng nhập</a> để đăng bài, bình luận và lưu tài liệu.
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Bài thảo luận</h2>
+        <form class="search-row" onsubmit="return runHomeSearch()">
+          <input type="text" id="home-search">
+          <input type="submit" class="btn" value="Tìm bài">
+        </form>
+        <div id="home-post-list"></div>
+      </div>
+
+    </div>
+
+    <div class="side">
+
+      <div class="card">
+        <h2 class="section-title">Thống kê nhanh</h2>
+        <table class="table">
+          <tr>
+            <td>Thành viên</td>
+            <td id="stat-users">0</td>
+          </tr>
+          <tr>
+            <td>Bài viết</td>
+            <td id="stat-posts">0</td>
+          </tr>
+          <tr>
+            <td>Tài liệu</td>
+            <td id="stat-resources">0</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Liên kết nhanh</h2>
+        <ul class="side-list">
+          <li><a href="resources.html">Kho tài liệu học tập</a></li>
+          <li><a href="post-form.html" onclick="startNewPost(); return false;">Đăng bài thảo luận</a></li>
+          <li><a href="profile.html">Trang cá nhân của tôi</a></li>
+          <li><a href="mod.html">Trang kiểm duyệt</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="section-title">Tài khoản demo</h2>
+        <ul class="side-list">
+          <li>mod / 123456 (kiểm duyệt viên)</li>
+          <li>an / 123456</li>
+          <li>binh / 123456</li>
+          <li>chi / 123456</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="clear"></div>
+
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/posts.js"></script>
+  <script type="text/javascript">
+    initHomePage();
+  </script>
+
+</body>
+</html>
